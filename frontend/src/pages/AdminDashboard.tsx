@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import adminAPI from "../services/adminApi";
- // ✅ import type
+
 interface Todo {
   _id: string;
   text: string;
